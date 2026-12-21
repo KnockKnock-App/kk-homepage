@@ -1,5 +1,5 @@
 /*
-[INPUT]: App.vue 结构与 friends.svg
+[INPUT]: App.vue 结构与 assets/friends.svg
 [OUTPUT]: 响应式布局和演示主题
 [POS]: 全局样式
 [PROTOCOL]: Update this header on change, then check AGENTS.md
@@ -103,7 +103,7 @@ form button:hover {
 }
 .hero {
   text-align: center;
-  background: url(./friends.svg) center 50% / min(1100px, 97%) auto no-repeat;
+  background: url(./assets/friends.svg) center 50% / min(1100px, 97%) auto no-repeat;
   padding: 79px 0 70px;
 }
 h1 br {

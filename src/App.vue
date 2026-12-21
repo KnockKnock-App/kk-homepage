@@ -20,7 +20,7 @@ import {
   Sun,
   Moon,
 } from "lucide-vue-next";
-import logo from "../knock.svg";
+import logo from "./assets/knock.svg";
 const client = import.meta.env.VITE_CLIENT_URL;
 const rooms = ref([
   [

@@ -1,5 +1,6 @@
 # kk-homepage
 Vue 3 + Vite 7 静态宣传页。依赖版本见 pnpm-lock.yaml。
+README.md 说明界面预览、本地运行和静态部署。
 index.html 载入 src/main.js。
 src/ 包含页面、样式与插画。
 docs/ 存放桌面端和移动端宣传截图。
